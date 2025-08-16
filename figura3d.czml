@@ -1,0 +1,68 @@
+[
+  {
+    "id": "document",
+    "name": "Figuras extruidas",
+    "version": "1.0"
+  },
+  {
+    "id": "circle1",
+    "name": "Círculo Bogotá",
+    "position": {
+      "cartographicDegrees": [-74.096, 4.629, 0]
+    },
+    "ellipse": {
+      "semiMajorAxis": 5000,
+      "semiMinorAxis": 5000,
+      "height": 0,
+      "extrudedHeight": 50000,
+      "material": {
+        "solidColor": {
+          "color": { "rgba": [0, 0, 255, 150] }
+        }
+      }
+    }
+  },
+  {
+    "id": "square2",
+    "name": "Cuadrado Barranquilla",
+    "polygon": {
+      "positions": {
+        "cartographicDegrees": [
+          -74.825, 11.00, 0,
+          -74.785, 11.00, 0,
+          -74.785, 10.96, 0,
+          -74.825, 10.96, 0
+        ]
+      },
+      "height": 0,
+      "extrudedHeight": 50000,
+      "material": {
+        "solidColor": {
+          "color": { "rgba": [255, 0, 0, 150] }
+        }
+      }
+    }
+  },
+  {
+    "id": "triangle3",
+    "name": "Triángulo Medellín",
+    "polygon": {
+      "positions": {
+        "cartographicDegrees": [
+          -75.5636, 6.2818, 0,
+          -75.5236, 6.2218, 0,
+          -75.6036, 6.2218, 0
+        ]
+      },
+      "height": 0,
+      "extrudedHeight": 50000,
+      "material": {
+        "solidColor": {
+          "color": { "rgba": [0, 255, 0, 150] }
+        }
+      }
+    }
+  }
+]
+
+
